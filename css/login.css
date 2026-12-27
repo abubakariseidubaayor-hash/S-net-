@@ -1,0 +1,111 @@
+body {
+}
+
+.login {
+  display: flex;
+  margin-top: 0px;
+  flex-direction: column;
+  position: relative;
+  top: 0px;
+  left: 5px;
+  right: 5px;
+  height: 700px;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid black;
+}
+
+.login-container {
+  padding-bottom: 3px;
+}
+.logo {
+  height: 70px;
+  width: 70px;
+  border-radius: 35px;
+}
+.welcome {
+  font-weight: bold;
+  padding-bottom: 2px;
+  margin-bottom: 2px;
+}
+.welcome-message {
+  padding-top: 0;
+  margin-top: 2px;
+  margin-bottom: 40px;
+}
+
+.name,
+.password {
+  width: 243px;
+  height: 40px;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 3px;
+  border-color: black;
+}
+.name:hover,
+.password:hover {
+  border-color: orange;
+  color: orange;
+  cursor: pointer;
+}
+
+.name:hover::placeholder,
+.password:hover::placeholder {
+  color: orange;
+}
+
+.password {
+  margin-bottom: 50px;
+}
+
+.login-button,
+.register-button {
+  width: 250px;
+  background-color: orange;
+  border: none;
+  border-radius: 3px;
+  height: 40px;
+  font-weight: bold;
+  color: white;
+}
+
+.login-button:hover,
+.register-button:hover {
+  background-color: rgb(215, 148, 24);
+  border-color: orange;
+
+  cursor: pointer;
+}
+
+.alternate-login-icons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.or {
+  margin-top: 300px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  background-color: white;
+  border-style: solid;
+  border-color: white;
+  margin: 10px;
+  border-width: 10px;
+}
+
+.google,
+.facebook {
+  height: 80px;
+  width: 50px;
+  border-radius: 100px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+.google:hover,
+.facebook:hover {
+    background-color: rgb(255, 245, 224);
+}

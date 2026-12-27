@@ -1,0 +1,64 @@
+.header{
+    display: flex;
+     font-family: Arial, Helvetica, sans-serif;
+        color: rgb(164, 164, 164);
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        
+}
+
+
+.title{
+    
+    font-weight: 600;
+    font-size:xx-large;
+ 
+}
+
+
+
+.h2{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+.body{
+    margin-top: 2px;
+    margin-bottom: 10px;
+    font-size: small;
+    color: rgb(153, 153, 153);
+}
+
+
+
+.browse-button{
+    color: black;
+    background-color: rgb(184, 144, 50);
+        padding: 10px;
+border-radius: 10px;
+border: none;
+  width: 150px;
+  height: 40px;
+}
+.join-button{
+    color: red;
+    background-color: rgb(31, 30, 30);
+        padding: 10px;
+border-radius: 10px;
+border-style: solid;
+border-color: red;
+  width: 150px;
+  height: 40px;
+}
+.join-button:hover {
+  background-color: rgb(255, 2, 2);
+  color: black;
+  border: none;
+}
+.browse-button:hover {
+  background-color: rgb(39, 38, 38);
+  color: rgb(206, 155, 35);
+  border-style: solid;
+  border-color: rgb(206, 155, 35);
+}
