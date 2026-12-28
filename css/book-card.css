@@ -20,7 +20,7 @@ section{
       border: 2px solid black;
   
     margin: 5px;
-  
+  min-width: 80%;
     border-radius: 30px;
     padding: 15px;
    
@@ -35,7 +35,7 @@ section:hover{
   object-fit: cover;
 }
 .book-card{
-    height: 300px;
+    height: 40vm;
     border: solid;
    border: 2px solid rgb(29, 29, 30);
     border-radius: 4px;
@@ -49,4 +49,22 @@ section:hover{
 
 .book-info{
     margin-left: 4px;
+}
+.add-to-collection-button {
+  color: red;
+  background-color: rgb(31, 30, 30);
+  padding: 10px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: red;
+  width: 150px;
+  height: 40px;
+  margin-left: 20%;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+.add-to-collection-button:hover {
+  background-color: rgb(255, 2, 2);
+  color: black;
+  border: none;
 }

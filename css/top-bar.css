@@ -15,8 +15,9 @@
 }
 .left-section{
  display: flex;
-    width:500px;
+    width:470px;
     flex-shrink: 0;
+    padding-top: 6.5px;
 }
 .middle-section{
 flex: 1;
@@ -26,16 +27,17 @@ max-width: 500px;
 display: flex;
 align-items: center;
 
+
 }
 .right-section{
-width: 300px;
+width: 400px;
 display: flex;
 flex-shrink: 0;
 }
 
 .logo-img {
   width: 100%;
-  height: 54px;
+  height: 50px;
   padding: 0;
   margin: 0;
 }
