@@ -54,6 +54,7 @@
   border-color: red;
   width: 150px;
   height: 40px;
+  border-width: 1px;
 }
 .join-button:hover {
   background-color: rgb(255, 2, 2);
@@ -64,5 +65,6 @@
   background-color: rgb(39, 38, 38);
   color: rgb(206, 155, 35);
   border-style: solid;
+  border-width: 1px;
   border-color: rgb(206, 155, 35);
 }
