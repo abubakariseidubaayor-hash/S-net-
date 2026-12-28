@@ -5,6 +5,17 @@
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  height: 200px;
+
+}
+
+.header::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(/book\ images/S-net_coin_header.jpeg) center /cover no-repeat;
+  opacity: 0.4;
+  z-index: -1;
 }
 
 .title {
@@ -22,6 +33,7 @@
   margin-bottom: 10px;
   font-size: small;
   color: rgb(153, 153, 153);
+  
 }
 
 .browse-button {
