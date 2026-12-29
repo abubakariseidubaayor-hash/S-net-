@@ -75,3 +75,27 @@ flex-shrink: 0;
   height: 15px;
 }
 
+.collection{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+}
+
+.collection-quantity{
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  box-sizing: border-box;
+  background-color: #e5484d;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 18px;
+  text-align: center;
+  border-radius: 9px;
+}
+

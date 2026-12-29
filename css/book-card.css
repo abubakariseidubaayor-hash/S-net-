@@ -37,6 +37,7 @@ section:hover {
   border: 2px solid rgb(29, 29, 30);
   border-radius: 4px;
   overflow: hidden;
+  min-width: 0;
 }
 
 .book-card:hover {
@@ -53,7 +54,7 @@ section:hover {
   flex-direction: row;
   margin-top: auto;
 }
-.add-to-collection-button {
+.add-to-collection-button,.read-now-button {
   color: red;
   background-color: rgb(31, 30, 30);
   padding: 0;
@@ -66,7 +67,7 @@ section:hover {
   margin-top: 1px;
   margin-bottom: 1px;
 }
-.add-to-collection-button:hover {
+.add-to-collection-button:hover, .read-now-button:hover {
   background-color: rgb(255, 2, 2);
   color: black;
 }
@@ -88,6 +89,9 @@ section:hover {
 }
 .book-name {
   padding: 20px 0 20px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .product-rating-stars {
   width: 100px;
@@ -95,4 +99,7 @@ section:hover {
   align-self: center;
   flex-shrink: 0;
   margin: 0 0 10px 10px;
+}
+.s-coins{
+  color: purple;
 }
