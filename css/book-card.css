@@ -1,70 +1,102 @@
-body{
-    color: black;
+body {
+  color: rgb(22, 22, 22);
 }
-.grid-box{
-    display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 20px;
-   padding: 50px 20px 0;
-
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  /*padding: 50px 20px 0 0;*/
 }
 
-.header{
-margin-top: 40px;
-margin-bottom: 40px;
-margin-left: 10px;
- padding-top: 100px;
-
+.header {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-left: 10px;
+  padding-top: 100px;
 }
-section{
-      border: 2px solid rgb(19, 18, 18);
- background-color: rgb(19, 18, 18)  ;
-    margin: 0px;
+section {
+  border: 2px solid rgb(19, 18, 18);
+  background-color: rgb(19, 18, 18);
+  margin: 0px;
   min-width: 80%;
-    border-radius: 3px;
-    padding: 15px;
-   
+  border-radius: 3px;
+  padding: 15px;
 }
-section:hover{
-      border-color: rgb(213, 184, 52);
+section:hover {
+  border-color: rgb(213, 184, 52);
 }
-.book-image{
- display: block;
+.book-image {
+  display: block;
   width: 100%;
   height: 200px;
   object-fit: cover;
 }
-.book-card{
-    height: 40vm;
-    border: solid;
-   border: 2px solid rgb(29, 29, 30);
-    border-radius: 4px;
+.book-card {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgb(29, 29, 30);
+  border-radius: 4px;
   overflow: hidden;
-  
-    
-}
-.book-card:hover{
-    border-color: rgb(213, 184, 52);
 }
 
-.book-info{
-    margin-left: 4px;
+.book-card:hover {
+  border-color: rgb(213, 184, 52);
+}
+
+.book-rating-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.add-buttons {
+  display: flex;
+  flex-direction: row;
+  margin-top: auto;
+ 
 }
 .add-to-collection-button {
   color: red;
   background-color: rgb(31, 30, 30);
-  padding: 10px;
+  padding: 0;
   border-radius: 10px;
   border-style: solid;
   border-color: red;
-  width: 150px;
+flex: 1;
   height: 40px;
-  margin-left: 20%;
-  margin-top: 10px;
-  margin-bottom: 4px;
+  margin-left: 2px;
+  margin-top: 1px;
+  margin-bottom: 1px;
 }
 .add-to-collection-button:hover {
   background-color: rgb(255, 2, 2);
   color: black;
-  border: none;
+
+}
+
+.book-name,
+.author,
+.genre,
+.s-coins,.product-rating-count {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  margin: 4px 0 0 10px;
+  outline: none;
+  word-break: keep-all;
+  word-wrap: break-word;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+}
+.book-name{
+  padding: 20px 0 20px 0;
+
+}
+.product-rating-stars{
+  width: 100px;
+  height: auto;
+  align-items: center;
+  flex-shrink: 0;
+  margin: 0 0 10px 10px;
 }

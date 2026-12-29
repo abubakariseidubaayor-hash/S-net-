@@ -44,19 +44,17 @@ books.forEach((book) => {
           /></div>
 
           <div class="book-name">${book.name}</div>
-          <div class="author">${book.author}</div>
-          <div class="genre">${book.genre}</div>
+         
+         
           <div class="book-rating-container">
-            <img class="product-rating-stars" src="/book images/ratings/rationg-${book.rating.stars * 10}.png">
-            <div class="product-rating-count">${book.count}</div>
+            <img class="product-rating-stars" src="/book images/ratings/rating-${book.rating.stars * 10}.png">
+            <div class="product-rating-count">${book.rating.count} </div>
           </div>
 
           <div class="s-coins"> ${(book.sCoins / 100).toFixed(2)}</div>
-          <div class="added-to-collection"> 
-            <img src="/book images/"> Added
-          </div>
-          
-          <div>
+         
+          <div class="add-buttons">
+            <button class="add-to-collection-button"> Read Now</button>
             <button class="add-to-collection-button"> Add to collection</button>
           </div>
         </div>
