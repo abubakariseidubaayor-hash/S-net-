@@ -1,4 +1,5 @@
 import { collection } from '../js/collection.js';
+import { books } from '../js/books.js';
 
 let booksHTML = "";
 books.forEach((book) => {
