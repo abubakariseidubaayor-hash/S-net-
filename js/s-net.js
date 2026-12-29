@@ -1,5 +1,5 @@
-import { collection } from '../js/collection.js';
-import { books } from '../js/books.js';
+import { collection, addToCollection } from "../js/collection.js";
+import { books } from "../js/books.js";
 
 let booksHTML = "";
 books.forEach((book) => {
@@ -31,33 +31,20 @@ books.forEach((book) => {
 
 document.querySelector(".js-books-grid").innerHTML = booksHTML;
 
+function updateCollectionQuantity() {
+  let collectionQuantity = 0;
+
+  collection.forEach((collectionItem) => {
+    collectionQuantity += collectionItem.quantity;
+  });
+
+  document.querySelector(".js-collection-quantity").innerHTML =
+    collectionQuantity > 99 ? "99+" : collectionQuantity;
+}
 document.querySelectorAll(".js-add-to-collection-button").forEach((button) => {
   button.addEventListener("click", () => {
     const bookId = button.dataset.bookId;
-
-    let matchingItem;
-
-    collection.forEach((item) => {
-      if (bookId === item.bookId) {
-        matchingItem = item;
-      }
-    });
-    if (matchingItem) {
-      matchingItem.quantity += 1;
-    } else {
-      collection.push({
-        bookId: bookId,
-        quantity: 1,
-      });
-    }
-
-    let collectionQuantity = 0;
-
-    collection.forEach((item) => {
-      collectionQuantity += item.quantity;
-    });
-
-    document.querySelector(".js-collection-quantity").innerHTML =
-      collectionQuantity > 99 ? "99+" : collectionQuantity;
+    addToCollection(bookId);
+    updateCollectionQuantity();
   });
 });
