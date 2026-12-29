@@ -1,2 +1,1 @@
-const collection =[
-];
+export const collection = [ ];
