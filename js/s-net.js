@@ -27,7 +27,7 @@ const books = [
     author: "Ice Master",
     genre: "Horror",
     rating: {
-      stars: 4.5,
+      stars: 4,
       count: 56,
     },
     sCoins: 1020,
