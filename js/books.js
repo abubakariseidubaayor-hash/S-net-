@@ -35,4 +35,52 @@ export const books = [
     },
     sCoins: 1020,
   },
+  {
+    id: "54e0eccd-8f36-462b-b68a-8182611d9add",
+    image: "/book images/WhatsApp Image 2026-12-29 at 22.38.22.jpeg",
+    name: "Survive The Apocalypse 2",
+    author: "Ice Master",
+    genre: "Horror",
+    rating: {
+      stars: 4.5,
+      count: 23,
+    },
+    sCoins: 900,
+  },
+  {
+    id: "3ebe75dc-64d2-4137-8860-1f5a963e534b",
+    image: "/book images/WhatsApp Image 2026-12-29 at 22.38.23 (1).jpeg",
+    name: "Survive The Apocalypse",
+    author: "Ice Master",
+    genre: "Horror",
+    rating: {
+      stars: 4.5,
+      count: 99,
+    },
+    sCoins: 840,
+  },
+  {
+    id: "8c9c52b5-5a19-4bcb-a5d1-158a74287c53",
+    image: "/book images/WhatsApp Image 2026-12-29 at 22.38.23 (2).jpeg",
+    name: "The Ability Steal System",
+    author: "Ice Master",
+    genre: "Horror",
+    rating: {
+      stars: 4,
+      count: 200,
+    },
+    sCoins: 900,
+  },
+  {
+    id: "dd82ca78-a18b-4e2a-9250-31e67412f98d",
+    image: "/book images/WhatsApp Image 2026-12-29 at 22.38.23.jpeg",
+    name: "Survive The Apocalypse",
+    author: "Ice Master",
+    genre: "Horror",
+    rating: {
+      stars: 4.5,
+      count: 23,
+    },
+    sCoins: 600,
+  },
 ];

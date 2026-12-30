@@ -44,6 +44,10 @@ flex-shrink: 0;
 
 
 .top-bar-buttons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   padding: 10px;
   border: none;
   background-color: rgb(37, 37, 37);
@@ -51,6 +55,9 @@ flex-shrink: 0;
   height: 50px;
   text-decoration: none;
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
 }
 
 .top-bar-buttons:hover {
