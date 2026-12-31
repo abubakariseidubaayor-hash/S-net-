@@ -2,7 +2,7 @@ document.body.insertAdjacentHTML("afterbegin", `
   <div class="top-bar">
     <div class="left-section">
       <div class="logo">
-        <a href="/"><img src="/top bar images/logo.jpeg" class="logo-img" alt="S-NET home"></a>
+        <a href="/"><img src="/book images/s-net-coins.png" class="logo-img" alt="S-NET home"></a>
       </div>
       <button class="top-bar-buttons">Browse Stories</button>
       <button class="top-bar-buttons">Writers</button>

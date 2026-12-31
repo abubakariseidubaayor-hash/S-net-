@@ -8,11 +8,11 @@
   right: 0;
   margin: 0;
   padding-bottom: none;
-  background-color: var(--bg);
+  background-color:#a81c24;
   position: fixed;
   z-index: 20;
   top: 0;
-  border-bottom: 1px solid rgb(213, 184, 52) ;
+  border-bottom: 1px solid #d62830;
  
 }
 .left-section{
@@ -39,9 +39,9 @@ flex-shrink: 0;
 
 .logo-img {
   width: 100%;
-  height: 50px;
-  padding: 0;
-  margin: 0;
+  height: 40px;
+  padding: 0 ;
+  margin: 3px 3px 5px 2px;
 }
 
 
@@ -64,14 +64,14 @@ flex-shrink: 0;
 }
 
 .top-bar-buttons:hover {
-  background-color: rgb(176, 165, 165);
+  background-color: #f0b038;
   color: var(--text);
 }
 
 .search-bar {
-   background-color: var(--bg);
+   background-color: #d62830;
  color: var(--text);
-  border: 1px solid #e5484d;
+  border: 1px solid #f0b038;
   border-radius: 6px;
   padding-left: 10px;
   flex: 1;
@@ -82,7 +82,7 @@ flex-shrink: 0;
 }
 .search-bar:focus {
   outline: none;
-  border-color: rgb(213, 184, 52);
+  border-color: #f0b038;
 }
 .search-icon {
   width: 100%;
@@ -103,7 +103,7 @@ flex-shrink: 0;
   height: 18px;
   padding: 0 5px;
   box-sizing: border-box;
-  background-color: #e5484d;
+  background-color: rgb(213, 184, 52);
   color: white;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;

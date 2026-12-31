@@ -2,14 +2,35 @@
   width: 400px;
   height: 250px;
   overflow-x: scroll;
+  overflow-y: hidden;
   display: flex;
   scroll-snap-type: x mandatory;
   scroll-marker-group: after;
   border-radius: 10px;
   anchor-name: --carousel;
   scroll-behavior: smooth;
+  margin: 2px;
 }
 
+.carousel {
+  background:
+    linear-gradient(rgb(19 18 18 / 0.5), rgb(19 18 18 / 0.5)),
+    url(/book\ images/S-net_coins_solid.png) center / contain no-repeat;
+}
+.carousel-image {
+  flex: 0 0 40%;
+  height: 100%;
+}
+
+.carousel-image img {
+  width: 100%;
+  padding-left: 5px;
+  height: 100%;
+}
+
+.carousel-image img {
+  object-fit: contain;
+}
 .carousel::-webkit-scrollbar {
   display: none;
 }
@@ -37,9 +58,50 @@
 
 .slide {
   flex: 0 0 100%;
- background-color: violet;
-   scroll-snap-align: center;
-
+  display: flex;
+  scroll-snap-align: center;
+  flex-direction: row;
+  
 }
 
+.sypnosis {
+  color: whitesmoke;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  margin: 50px 0 20px 10px;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+  word-break: keep-all;
+  word-wrap: break-word;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  flex: 1;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  align-self: flex-start;
+}
 
+.slide {
+  position: relative;
+}
+
+.slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.carousel-image,
+.sypnosis {
+  position: relative;
+  z-index: 1;
+}

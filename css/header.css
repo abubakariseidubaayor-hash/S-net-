@@ -3,80 +3,80 @@
   isolation: isolate;
   display: flex;
   font-family: Arial, Helvetica, sans-serif;
-  color: rgb(164, 164, 164);
   align-items: center;
   justify-content: center;
   flex-direction: column;
   height: 200px;
   margin: 0;
   padding: 0;
+  
+  background-color: rgb(19, 18, 18);
   left: 0;
   margin-top: 40px;
   padding-top: 100px;
   padding-bottom: 40px;
-  
 }
 
 .header::before {
   content: "";
   position: absolute;
   inset: 0;
-    background: url(/book\ images/S-net_coin_header.jpeg) center / 130% no-repeat;
-  opacity: 0.2;
+  background: url(/book\ images/S-net_coins_solid.png) center / 130% no-repeat;
   z-index: -1;
+ filter: brightness(0.5) contrast(1);
 }
 
 .title {
   font-weight: 600;
   font-size: xx-large;
+  color:#f0b038
 }
 
 .h2 {
   padding-top: 20px;
   padding-bottom: 10px;
   font-weight: bold;
+   color:#f0b038
 }
 .header-body {
   margin-top: 2px;
   margin-bottom: 10px;
   margin-left: 0;
   font-size: small;
+   color:#d62830;
 }
 
 .browse-button {
   color: var(--bg);
-  background-color: rgb(184, 144, 50);
+  background-color: #f0b038;
   padding: 10px;
   border-radius: 10px;
   border: none;
   width: 150px;
   height: 40px;
-    transition: 0.2s;
+  transition: 0.2s;
 }
 .join-button {
-  color: rgb(255, 2, 2);
+  color: #d62830;
   background-color: var(--bg);
   padding: 10px;
   border-radius: 10px;
   border-style: solid;
-  border-color: rgb(255, 2, 2);
+  border-color: #d62830;
   width: 150px;
   height: 40px;
   border-width: 1px;
-    transition: 0.2s;
+  transition: 0.2s;
 }
 .join-button:hover {
-  background-color: rgb(255, 2, 2);
+  background-color: #d62830;
   color: var(--bg);
   border: none;
 }
 .browse-button:hover {
   background-color: var(--bg);
-  color: rgb(206, 155, 35);
+  color: #f0b038;
   border-style: solid;
   border-width: 1px;
-  border-color: rgb(206, 155, 35);
-}
-:root.light .header {
-  background-color: rgb(19, 18, 18);
+  border-color: #f0b038;
 }
