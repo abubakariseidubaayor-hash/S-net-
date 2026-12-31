@@ -1,0 +1,45 @@
+.carousel {
+  width: 400px;
+  height: 250px;
+  overflow-x: scroll;
+  display: flex;
+  scroll-snap-type: x mandatory;
+  scroll-marker-group: after;
+  border-radius: 10px;
+  anchor-name: --carousel;
+  scroll-behavior: smooth;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.slide::scroll-marker {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: rgb(255, 2, 2);
+}
+
+.slide::scroll-marker:target-current {
+  background: rgb(206, 155, 35);
+}
+
+.carousel::scroll-marker-group {
+  position: absolute;
+  position-anchor: --carousel;
+  bottom: calc(anchor(bottom) + 10px);
+  justify-self: anchor-center;
+  display: flex;
+  gap: 8px;
+}
+
+.slide {
+  flex: 0 0 100%;
+ background-color: violet;
+   scroll-snap-align: center;
+
+}
+
+

@@ -1,9 +1,23 @@
 p{
     margin: 0;
-    color: white;
+    color: var(--text);
 }
 body{
     margin: 0;
-    background-color: rgb(24, 24, 24);
+
 }
 
+:root {
+  --bg: #131212;
+  --text: #ffffff;
+}
+
+:root[data-theme="light"] {
+  --bg: #f7f5f0;
+  --text: #161616;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}

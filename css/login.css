@@ -1,6 +1,8 @@
 body {
 }
-
+a {
+  color: rgb(213, 184, 52);
+}
 .login {
   display: flex;
   margin-top: 0px;
