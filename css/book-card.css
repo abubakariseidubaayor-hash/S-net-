@@ -23,7 +23,7 @@ section {
   padding: 0px 15px 0 15px;
 }
 section:hover {
-  border-color: rgb(213, 184, 52);
+  border-color: #f0b038;
 }
 .book-image {
   display: block;
@@ -42,7 +42,7 @@ section:hover {
 }
 
 .book-card:hover {
-  border-color: rgb(213, 184, 52);
+  border-color: #f0b038;
  
 }
 
@@ -57,12 +57,12 @@ section:hover {
   margin-top: auto;
 }
 .add-to-collection-button,.read-now-button {
-  color: rgb(255, 2, 2);
+  color: #5c0a10;
    background-color: var(--bg);
   padding: 0;
   border-radius: 2px;
   border-style: solid;
-  border-color: rgb(255, 2, 2);
+  border-color: #5c0a10;
   border-width: 0.5px;
   flex: 1;
   height: 40px;
@@ -93,10 +93,14 @@ section:hover {
   text-decoration: none;
 }
 .book-name {
-  padding: 20px 0 20px 0;
+  padding: 10px 0 10px 0;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.book-name:hover{
+  text-decoration: underline;
+  cursor: pointer;
 }
 .product-rating-stars {
   width: 100px;
@@ -106,5 +110,6 @@ section:hover {
   margin: 0 0 10px 10px;
 }
 .s-coins{
-  color: purple;
+  color: #f0b038;
 }
+

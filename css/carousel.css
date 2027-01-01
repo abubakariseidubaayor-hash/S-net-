@@ -1,6 +1,6 @@
 .carousel {
-  width: 400px;
-  height: 250px;
+  width: 70%;
+  height: 60vh;
   overflow-x: scroll;
   overflow-y: hidden;
   display: flex;
@@ -9,7 +9,7 @@
   border-radius: 10px;
   anchor-name: --carousel;
   scroll-behavior: smooth;
-  margin: 2px;
+   margin: 2px ;
 }
 
 .carousel {
@@ -35,6 +35,31 @@
   display: none;
 }
 
+.about-book {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+  margin-left: 20px;
+}
+
+.slide .sypnosis {
+  flex: none;
+  margin: 15px 0 0 10px;
+  font-size: 15px;
+}
+.slide .book-name-slide
+{
+  flex: none;
+  margin: 30px 0 0 10px;
+  font-size: 30px;
+} 
+
+.slide .sypnosis {
+  margin-top: 10px;
+}
 .slide::scroll-marker {
   content: "";
   width: 14px;
@@ -64,7 +89,7 @@
   
 }
 
-.sypnosis {
+.sypnosis,.book-name-slide{
   color: whitesmoke;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: 400;

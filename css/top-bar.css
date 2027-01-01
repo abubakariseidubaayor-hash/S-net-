@@ -8,42 +8,37 @@
   right: 0;
   margin: 0;
   padding-bottom: none;
-  background-color:#a81c24;
+  background-color: #5c0a10;
   position: fixed;
   z-index: 20;
   top: 0;
-  border-bottom: 1px solid #d62830;
- 
+  border-bottom: 1px solid #5c0a10;
 }
-.left-section{
- display: flex;
-    width:470px;
-    flex-shrink: 0;
-    padding-top: 4px;
-}
-.middle-section{
-flex: 1;
-margin-left: 2px;
-margin-right: 20px;
-max-width: 500px;
-display: flex;
-align-items: center;
+.left-section {
+  display: flex;
 
-
+  flex-shrink: 0;
+  padding-top: 4px;
 }
-.right-section{
-width: 450px;
-display: flex;
-flex-shrink: 0;
+.middle-section {
+  flex: 1;
+  margin-left: 2px;
+  margin-right: 20px;
+ max-width: 280px;
+  display: flex;
+  align-items: center;
+}
+.right-section {
+  display: flex;
+  flex-shrink: 0;
 }
 
 .logo-img {
-  width: 100%;
+  width: auto;
   height: 40px;
-  padding: 0 ;
+  padding: 0;
   margin: 3px 3px 5px 2px;
 }
-
 
 .top-bar-buttons {
   display: inline-flex;
@@ -52,8 +47,8 @@ flex-shrink: 0;
   box-sizing: border-box;
   padding: 10px;
   border: none;
-    background-color: transparent;
-  color: var(--text);
+  background-color: transparent;
+  color: whitesmoke;
   height: 50px;
   text-decoration: none;
   font-family: Arial, Helvetica, sans-serif;
@@ -65,20 +60,18 @@ flex-shrink: 0;
 
 .top-bar-buttons:hover {
   background-color: #f0b038;
-  color: var(--text);
+  color:  #161616;
 }
 
 .search-bar {
-   background-color: #d62830;
- color: var(--text);
-  border: 1px solid #f0b038;
+  background-color: #5c0a10;
+  color:whitesmoke;
+  border: 1px solid #8b111a;
   border-radius: 6px;
   padding-left: 10px;
   flex: 1;
-  width: 30px;
-  height: 36px;
+  height: 7vh;
   margin-right: 2px;
-
 }
 .search-bar:focus {
   outline: none;
@@ -89,13 +82,13 @@ flex-shrink: 0;
   height: 15px;
 }
 
-.collection{
+.collection {
   display: flex;
   flex-direction: row;
   position: relative;
 }
 
-.collection-quantity{
+.collection-quantity {
   position: absolute;
   top: 2px;
   right: 0;
@@ -103,7 +96,7 @@ flex-shrink: 0;
   height: 18px;
   padding: 0 5px;
   box-sizing: border-box;
-  background-color: rgb(213, 184, 52);
+  background-color: #f0b038;
   color: white;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;

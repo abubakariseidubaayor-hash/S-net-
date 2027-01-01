@@ -20,11 +20,11 @@ books.forEach((book) => {
 
           <div class="s-coins">S-Coins: ${(book.sCoins / 100).toFixed(2)} </div>
          
-          <div class="add-buttons">
+          <!--<div class="add-buttons">
             <button class="read-now-button"> Read Now</button>
             <button class="add-to-collection-button js-add-to-collection-button" 
             data-book-id="${book.id}"> Add to collection</button>
-          </div>
+          </div>-->
         </div>
     `;
 });
